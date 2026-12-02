@@ -1,608 +1,115 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Guilherme Pace | Software Engineer</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<!-- Primary Meta Tags -->
-		<meta name="title" content="Guilherme Pace | Software Engineer">
-		<meta name="description" content="">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guilherme Pace · Engineer</title>
+  <meta name="description" content="Guilherme Pace, engineer. I build reliable, cost-efficient production platforms and tie infrastructure decisions to what they mean for the business.">
+  <link rel="canonical" href="https://guilhermepace.com/">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://guilhermepace.com/">
+  <meta property="og:title" content="Guilherme Pace · Engineer">
+  <meta property="og:description" content="Engineer building reliable, cost-efficient production platforms and putting AI agents to work in engineering, safely.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Guilherme Pace · Engineer">
+  <meta name="twitter:description" content="Engineer building reliable, cost-efficient production platforms and putting AI agents to work in engineering, safely.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d12'/%3E%3Cpath d='M4 17h7l2-6 3 11 2-5h10' fill='none' stroke='%232dd4bf' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="spotlight" aria-hidden="true"></div>
 
-		<!-- Open Graph / Facebook -->
-		<meta property="og:type" content="website">
-		<meta property="og:url" content="https://guilhermepace.com/">
-		<meta property="og:title" content="Guilherme Pace | Software Engineer">
-		<meta property="og:description" content="">
-		<meta property="og:image" content="images/headshot.JPG">
+  <div class="layout">
+    <header class="side">
+      <div>
+        <!-- Optional photo: add a square image (e.g. /photo.jpg, ~400x400) and uncomment the line below.
+        <img class="photo" src="/photo.jpg" width="88" height="88" alt="Portrait of Guilherme Pace">
+        -->
+        <p class="status">All systems operational</p>
+        <h1>Guilherme Pace</h1>
+        <p class="role">Engineer · reliability, platforms, AI</p>
+        <p class="pitch">I build reliable, cost-efficient production platforms, and I tie infrastructure decisions to what they mean for the business.</p>
+        <svg class="trace" viewBox="0 0 700 120" preserveAspectRatio="xMinYMid slice" aria-hidden="true" focusable="false">
+          <line class="grid" x1="0" y1="20" x2="700" y2="20"/>
+          <line class="grid" x1="0" y1="100" x2="700" y2="100"/>
+          <path class="path" d="M0 60 L120 60 L140 28 L160 96 L178 60 L700 60"/>
+          <circle class="pulse" r="3.5" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.9;1" dur="5s" begin="3.2s" repeatCount="indefinite"/>
+            <animateMotion path="M0 60 L120 60 L140 28 L160 96 L178 60 L700 60" dur="5s" begin="3.2s" repeatCount="indefinite"/>
+          </circle>
+        </svg>
+        <nav class="toc" aria-label="Sections">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#ai">Building with AI</a></li>
+            <li><a href="#flying">Off the clock</a></li>
+          </ul>
+        </nav>
+      </div>
+      <ul class="contact" aria-label="Contact">
+        <li><a href="https://www.linkedin.com/in/guilhermepace/">LinkedIn</a></li>
+        <li><a href="https://github.com/guipace">GitHub</a></li>
+        <li><a href="mailto:hello@guilhermepace.com">Email: hello@guilhermepace.com</a></li>
+      </ul>
+    </header>
 
-		<!-- Twitter -->
-		<meta property="twitter:card" content="summary_large_image">
-		<meta property="twitter:url" content="https://guilhermepace.com/">
-		<meta property="twitter:title" content="Guilherme Pace | Software Engineer">
-		<meta property="twitter:description" content="">
-		<meta property="twitter:image" content="images/headshot.JPG">
+    <div class="content">
+      <main id="content">
+        <section id="about" aria-labelledby="about-h">
+          <h2 id="about-h">About</h2>
+          <p>I'm an engineer who cares about how systems behave in production. Right now I specialize in site reliability, leading work on reliability, platform engineering, cloud cost and security across production Kubernetes on AWS for a high-traffic platform.</p>
+          <p>I treat infrastructure as a business decision: I weigh cost, risk and impact together, and I make those trade-offs clear to the people who have to make them. That habit comes from an earlier career in finance and strategy, and I bring it to every team I work with, in English or Portuguese.</p>
+        </section>
 
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.11.0/devicon.min.css">
-		<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<!-- Google tag (gtag.js) -->
-		<script async src="https://www.googletagmanager.com/gtag/js?id=G-872E324M1D"></script>
-		<script>
-		  window.dataLayer = window.dataLayer || [];
-		  function gtag(){dataLayer.push(arguments);}
-		  gtag('js', new Date());
-		
-		  gtag('config', 'G-872E324M1D');
-		</script>
-	</head>
-	<body class="is-preload landing">
-		<div id="page-wrapper">
+        <section id="ai" aria-labelledby="ai-h">
+          <h2 id="ai-h">Building with AI</h2>
+          <p>I see AI as leverage: it helps engineers and teams build more, and build better, than they could on their own. I build agents into everyday engineering work, like code review, documentation and turning tickets into pull requests.</p>
+          <p>I'm interested in where agents genuinely help and where they don't, and I care as much about the guardrails as the output: what an agent can touch, what it can spend, and when a person has to sign off.</p>
+        </section>
 
-			<!-- Header -->
-				<header id="header">
-					<h1 id="logo"><a href="index.html">Guilherme Pace</a></h1>
-					<nav id="nav">
-						<ul>
-							<li><a href="Guilherme_Pace_Resume.pdf">Resume</a></li>
-							<li>
-								<a href="#two">Portfolio</a>
-								<ul>
-									<li><a href="#two">SoarvieW</a></li>
-									<li><a href="#three">Tempo</a></li>
-									<li><a href="#four">FilmUp</a></li>
-									<li><a href="#five">SyncUP</a></li>
-									<!-- <li>
-										<a href="#">Submenu</a>
-										<ul>
-											<li><a href="#">Option 1</a></li>
-											<li><a href="#">Option 2</a></li>
-											<li><a href="#">Option 3</a></li>
-											<li><a href="#">Option 4</a></li>
-										</ul>
-									</li> -->
-								</ul>
-							</li>
-							<li><a href="#six">Skills</a></li>
-							<li><a href="#seven" class="button primary">Contact Me</a></li>
-						</ul>
-					</nav>
-				</header>
+        <section id="flying" aria-labelledby="flying-h">
+          <h2 id="flying-h">Off the clock</h2>
+          <p>Aviation and travel are my big passions. I'm a private pilot and a glider pilot, gliding is my favorite kind of flying, and I travel whenever I get the chance.</p>
+          <p>On the ground, I'm usually running, at CrossFit, or tinkering with my homelab.</p>
+        </section>
+      </main>
 
-			<!-- Banner -->
-				<section id="banner">
-					<div class="inner">
-						<h2>GUILHERME PACE</h2>
-						<div><img id='headshot' src="images/headshot.JPG" alt="headshot" /></div>
-						<h3>Software Engineer</h3>
-						<!-- <p>Another fine responsive<br />
-						site template freebie<br />
-						crafted by HTML5 UP.</p> -->
-						<ul class="icons">
-							<li><a href="https://www.linkedin.com/in/guilhermepace/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/guipace" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							<li><a href="https://angel.co/u/guilherme-pace" class="icon brands alt fa-angellist"><span class="label">AngelList</span></a></li>
-							<li><a href="mailto:pace.gui@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-						</ul>
-						<!-- <ul class="actions special">
-							<li><a href="#" class="button primary">RESUME</a></li>
-						</ul> -->
-					</div>
-					<a href="#one" class="more scrolly">Learn More</a>
-				</section>
-				<!-- <section id="banner">
-					<div class="content">
-						<header>
-							<h2>Guilherme Pace</h2>
-							<h3>Software Engineer</h3> -->
-							<!-- <p>And there are no hoverboards or flying cars.<br />
-							Just apps. Lots of mother flipping apps.</p> -->
-						<!-- </header>
-						<span class="image"><img src="images/headshot.JPG" alt="" /></span>
-					</div>
-					<a href="#one" class="goto-next scrolly">Next</a>
-				</section> -->
+      <footer>© <span id="year">2026</span> Guilherme Pace</footer>
+    </div>
+  </div>
 
-			<!-- One -->
-				<section id="one" class="spotlight style1 bottom">
-					<span class="image fit main"><img src="images/clouds2.jpg" alt="" /></span>
-					<div class="content">
-						<div class="container">
-							<div id='aboutMe' class="row">
-								<div class="col-4 col-12-medium">
-									<header style="text-align: center;">
-										<h2>About Me</h2>
-										<p>{ Software, Aviation, Finance }</p>
-										<a href="Guilherme_Pace_Resume.pdf" class="button primary">RESUME</a>
-									</header>
-								</div>
-								<div class="col-8 col-12-medium">
-									<p>Driven software engineer with a background in finance and over ten years of proven achievements in software development, investor relations, financial analysis, and strategic sourcing.</p>
-									<p>Curious problem solver and passionate for tackling challenges that combine analytical and strategic thinking. I enjoy the process of developing applications and collaborating with others to develop effective software solutions. I also have a life-long passion for aviation and the sport of soaring in particular.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-					<a href="#two" class="goto-next scrolly">Next</a>
-				</section>
-
-			<!-- Two -->
-				<section id="two" class="spotlight style2 right">
-					<span class="image fit main"><img src="images/soarview.JPG" alt="" /></span>
-					<div class="content" style="min-height: max-content;">
-						<header>
-							<h2>SoarvieW</h2>
-							<p>SoarView is a full-stack web application for glider pilots to upload, review and share flights they've recorded on a GPS.</p>
-							<div style="display: flex; justify-content: space-around;">
-								<div style="display: flex; flex-direction: column;">
-									<div style="text-align: center;">FRONTEND</div>
-									<ul>
-										<li>
-											<i class="devicon-javascript-plain colored"></i>
-											<span>JavaScript</span>
-										</li>
-										<li>
-											<i class="devicon-react-original colored"></i>
-											<span>React</span>
-										</li>
-										<li>
-											<i class="devicon-redux-original colored"></i>
-											<span>Redux</span>
-										</li>
-										<li>
-											<i class="devicon-nodejs-plain colored"></i>
-											<span>Node.js</span>
-										</li>
-										<li>
-											<i class="devicon-html5-plain colored"></i>
-											<span>HTML</span>
-										</li>
-										<li>
-											<i class="devicon-css3-plain colored"></i>
-											<span>CSS</span>
-										</li>
-										<li>
-											<span>Tailwind</span>
-										</li>
-									</ul>
-								</div>
-								<div style="display: flex; flex-direction: column;">
-									<div style="text-align: center;">BACKEND</div>
-									<ul>
-										<li>
-											<i class="devicon-python-plain colored"></i>
-											<span>Python</span>
-										</li>
-										<li>
-											<i class="devicon-flask-original"></i>
-											<span>Flask</span>
-										</li>
-										<li>
-											<i class="devicon-sqlalchemy-plain"></i>
-											<span>SQLAlchemy</span>
-										</li>
-										<li>
-											<i class="devicon-postgresql-plain colored"></i>
-											<span>PostgreSQL</span>
-										</li>
-										<li>
-											<i class="devicon-amazonwebservices-original colored"></i>
-											<span>AWS S3</span>
-										</li>
-										<li>
-											<i class="devicon-docker-plain colored"></i>
-											<span>Docker</span>
-										</li>
-									</ul>
-								</div>
-							</div>
-						</header>
-						<!-- <p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing. Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan consequat adipiscing lorem.</p> -->
-						<ul class="actions">
-							<li><a href="https://soarview.herokuapp.com/" class="button">Live App</a></li>
-							<li><a href="https://github.com/guipace/SoarView" class="button">Repository</a></li>
-						</ul>
-					</div>
-					<a href="#three" class="goto-next scrolly">Next</a>
-				</section>
-
-			<!-- Three -->
-				<section id="three" class="spotlight style3 left">
-					<span class="image fit main bottom"><img src="images/tempo.JPG" alt="" /></span>
-					<div class="content">
-						<header>
-							<h2>Tempo</h2>
-							<p>Tempo is a full-stack web application and a music sharing platform dedicated to electronic music inspired on SoundCloud.</p>
-							<div style="display: flex; justify-content: space-around;">
-								<div style="display: flex; flex-direction: column;">
-									<div style="text-align: center;">FRONTEND</div>
-									<ul>
-										<li>
-											<i class="devicon-javascript-plain colored"></i>
-											<span>JavaScript</span>
-										</li>
-										<li>
-											<i class="devicon-react-original colored"></i>
-											<span>React</span>
-										</li>
-										<li>
-											<i class="devicon-redux-original colored"></i>
-											<span>Redux</span>
-										</li>
-										<li>
-											<i class="devicon-nodejs-plain colored"></i>
-											<span>Node.js</span>
-										</li>
-										<li>
-											<i class="devicon-html5-plain colored"></i>
-											<span>HTML</span>
-										</li>
-										<li>
-											<i class="devicon-css3-plain colored"></i>
-											<span>CSS</span>
-										</li>
-										<li>
-											<span>Tailwind</span>
-										</li>
-									</ul>
-								</div>
-								<div style="display: flex; flex-direction: column;">
-									<div style="text-align: center;">BACKEND</div>
-									<ul>
-										<li>
-											<i class="devicon-javascript-plain colored"></i>
-											<span>JavaScript</span>
-										</li>
-										<li>
-											<i class="devicon-express-original"></i>
-											<span>Express.js</span>
-										</li>
-										<li>
-											<i class="devicon-sequelize-plain"></i>
-											<span>Sequelize</span>
-										</li>
-										<li>
-											<i class="devicon-postgresql-plain colored"></i>
-											<span>PostgreSQL</span>
-										</li>
-										<li>
-											<i class="devicon-amazonwebservices-original colored"></i>
-											<span>AWS S3</span>
-										</li>
-									</ul>
-								</div>
-							</div>
-						</header>
-						<!-- <p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing. Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan consequat adipiscing lorem.</p> -->
-						<ul class="actions">
-							<li><a href="https://tempo-project-0.herokuapp.com/" class="button">Live App</a></li>
-							<li><a href="https://github.com/guipace/Tempo" class="button">Repository</a></li>
-						</ul>
-					</div>
-					<a href="#four" class="goto-next scrolly">Next</a>
-				</section>
-
-			<!-- Four -->
-			<section id="four" class="spotlight style2 right">
-				<span class="image fit main"><img src="images/filmup.JPG" alt="" /></span>
-				<div class="content">
-					<header>
-						<h2>FilmUp</h2>
-						<p>FilmUp is a full-stack web application that allows users search, collect and review movies and is inspired on GoodReads.</p>
-						<div style="display: flex; justify-content: space-around;">
-							<div style="display: flex; flex-direction: column;">
-								<div style="text-align: center;">FRONTEND</div>
-								<ul>
-									<li>
-										<i class="devicon-javascript-plain colored"></i>
-										<span>JavaScript</span>
-									</li>
-									<li>
-										<i class="devicon-nodejs-plain colored"></i>
-										<span>Node.js</span>
-									</li>
-									<li>
-										<span>Pug</span>
-									</li>
-									<li>
-										<i class="devicon-html5-plain colored"></i>
-										<span>HTML</span>
-									</li>
-									<li>
-										<i class="devicon-css3-plain colored"></i>
-										<span>CSS</span>
-									</li>
-								</ul>
-							</div>
-							<div style="display: flex; flex-direction: column;">
-								<div style="text-align: center;">BACKEND</div>
-								<ul>
-									<li>
-										<i class="devicon-javascript-plain colored"></i>
-										<span>JavaScript</span>
-									</li>
-									<li>
-										<i class="devicon-express-original"></i>
-										<span>Express.js</span>
-									</li>
-									<li>
-										<i class="devicon-sequelize-plain"></i>
-										<span>Sequelize</span>
-									</li>
-									<li>
-										<i class="devicon-postgresql-plain colored"></i>
-										<span>PostgreSQL</span>
-									</li>
-								</ul>
-							</div>
-						</div>
-					</header>
-					<!-- <p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing. Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan consequat adipiscing lorem.</p> -->
-					<ul class="actions">
-						<li><a href="https://filmup-project.herokuapp.com/" class="button">Live App</a></li>
-						<li><a href="https://github.com/MattMav21/FilmUp-Project" class="button">Repository</a></li>
-					</ul>
-				</div>
-				<a href="#five" class="goto-next scrolly">Next</a>
-			</section>
-
-			<!-- Five -->
-			<section id="five" class="spotlight style3 left">
-				<span class="image fit main bottom"><img src="images/syncup.JPG" alt="" /></span>
-				<div class="content">
-					<header>
-						<h2>SyncUP</h2>
-						<p>SyncUP is a full-stack application and social media platform focused on themed groups and event planning inspired on Meetup.</p>
-						<div style="display: flex; justify-content: space-around;">
-							<div style="display: flex; flex-direction: column;">
-								<div style="text-align: center;">FRONTEND</div>
-								<ul>
-									<li>
-										<i class="devicon-javascript-plain colored"></i>
-										<span>JavaScript</span>
-									</li>
-									<li>
-										<i class="devicon-react-original colored"></i>
-										<span>React</span>
-									</li>
-									<li>
-										<i class="devicon-redux-original colored"></i>
-										<span>Redux</span>
-									</li>
-									<li>
-										<i class="devicon-nodejs-plain colored"></i>
-										<span>Node.js</span>
-									</li>
-									<li>
-										<i class="devicon-html5-plain colored"></i>
-										<span>HTML</span>
-									</li>
-									<li>
-										<i class="devicon-css3-plain colored"></i>
-										<span>CSS</span>
-									</li>
-								</ul>
-							</div>
-							<div style="display: flex; flex-direction: column;">
-								<div style="text-align: center;">BACKEND</div>
-								<ul>
-									<li>
-										<i class="devicon-python-plain colored"></i>
-										<span>Python</span>
-									</li>
-									<li>
-										<i class="devicon-flask-original"></i>
-										<span>Flask</span>
-									</li>
-									<li>
-										<i class="devicon-sqlalchemy-plain"></i>
-										<span>SQLAlchemy</span>
-									</li>
-									<li>
-										<i class="devicon-postgresql-plain colored"></i>
-										<span>PostgreSQL</span>
-									</li>
-									<li>
-										<i class="devicon-amazonwebservices-original colored"></i>
-										<span>AWS S3</span>
-									</li>
-									<li>
-										<i class="devicon-docker-plain colored"></i>
-										<span>Docker</span>
-									</li>
-								</ul>
-							</div>
-						</div>
-					</header>
-					<!-- <p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing. Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan consequat adipiscing lorem.</p> -->
-					<ul class="actions">
-						<li><a href="https://syncup-app.herokuapp.com/" class="button">Live App</a></li>
-						<li><a href="https://github.com/GaronSmith/syncUP" class="button">Repository</a></li>
-					</ul>
-				</div>
-				<a href="#six" class="goto-next scrolly">Next</a>
-			</section>
-
-			<!-- Six -->
-				<section id="six" class="wrapper style1 special fade-up">
-					<div class="container">
-						<header class="major">
-							<h2>Skills</h2>
-							<!-- <p>Technologies I have used</p> -->
-						</header>
-						<div class="box alt">
-							<div class="row gtr-uniform">
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #F7DF1E;">
-										<img src='images/javascript.svg' alt='javascript'/>
-									</div>
-									<!-- <span class="icon brands alt major fa-js"></span> -->
-									<h3>JavaScript</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #3776AB;">
-										<img src='images/python.svg' alt='python'/>
-									</div>
-									<!-- <span class="icon brands alt major fa-python"></span> -->
-									<h3>Python</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #61DAFB;">
-										<img src='images/react.svg' alt='react'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-flask"></span> -->
-									<h3>React</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #764ABC;">
-										<img src='images/redux.svg' alt='redux'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-paper-plane"></span> -->
-									<h3>Redux</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #339933;">
-										<img src='images/node-dot-js.svg' alt='node.js'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-file"></span> -->
-									<h3>Node.js</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #FFFFFF;">
-										<img src='images/express.svg' alt='express'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>Express.js</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #FFFFFF;">
-										<img src='images/flask.svg' alt='flask'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>Flask</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #336791;">
-										<img src='images/postgresql.svg' alt='postgresql'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>PostgreSQL</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #2496ED;">
-										<img src='images/docker.svg' alt='docker'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>Docker</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #E34F26;">
-										<img src='images/html5.svg' alt='html5'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>HTML</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #1572B6;">
-										<img src='images/css3.svg' alt='css3'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>CSS</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #F05032;">
-										<img src='images/git.svg' alt='git'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>Git</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #FFFFFF;">
-										<img src='images/github.svg' alt='github'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>GitHub</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #232F3E;">
-										<img src='images/amazonaws.svg' alt='aws'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>AWS S3</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<div class='icon_container' style="background: #430098;">
-										<img src='images/heroku.svg' alt='heroku'/>
-									</div>
-									<!-- <span class="icon solid alt major fa-lock"></span> -->
-									<h3>Heroku</h3>
-									<!-- <p>Feugiat accumsan lorem eu ac lorem amet accumsan donec. Blandit orci porttitor.</p> -->
-								</section>
-							</div>
-						</div>
-						<!-- <footer class="major">
-							<ul class="actions special">
-								<li><a href="#" class="button">Magna sed feugiat</a></li>
-							</ul>
-						</footer> -->
-					</div>
-				</section>
-
-			<!-- Seven -->
-				<section id="seven" class="wrapper style2 special fade">
-					<div class="container">
-						<header>
-							<h2>Contact Me</h2>
-							<!-- <p>Ante metus praesent faucibus ante integer id accumsan eleifend</p> -->
-						</header>
-						<form method="post" action="https://formspree.io/f/xvodpwqw" class="cta">
-							<div class="row gtr-uniform gtr-50">
-								<div class="col-12 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Your Email Address" /></div>
-								<div class="col-12 col-12-xsmall"><textarea name="message" id="message" placeholder="Your Message"></textarea></div>
-								<div class="col-4 col-12-xsmall"><input type="submit" value="Submit" class="fit primary" /></div>
-							</div>
-						</form>
-					</div>
-				</section>
-
-			<!-- Footer -->
-				<footer id="footer">
-					<ul class="icons">
-						<li><a href="https://www.linkedin.com/in/guilhermepace/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/guipace" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://angel.co/u/guilherme-pace" class="icon brands alt fa-angellist"><span class="label">AngelList</span></a></li>
-						<li><a href="mailto:pace.gui@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; Guilherme Pace. All rights reserved.</li><li>Design: HTML5 UP</li>
-					</ul>
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      addEventListener("pointermove", function (e) {
+        document.documentElement.style.setProperty("--x", e.clientX + "px");
+        document.documentElement.style.setProperty("--y", e.clientY + "px");
+      }, { passive: true });
+    }
+    if ("IntersectionObserver" in window) {
+      var links = document.querySelectorAll(".toc a");
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          links.forEach(function (a) {
+            if (a.hash === "#" + entry.target.id) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
+        });
+      }, { rootMargin: "-35% 0px -60% 0px" });
+      document.querySelectorAll("main section").forEach(function (s) { io.observe(s); });
+      addEventListener("scroll", function () {
+        if (innerHeight + scrollY < document.documentElement.scrollHeight - 2) return;
+        links.forEach(function (a, i) {
+          if (i === links.length - 1) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        });
+      }, { passive: true });
+    }
+  </script>
+</body>
 </html>
